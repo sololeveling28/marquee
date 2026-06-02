@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BookMyShow — Sample</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Sample BookMyShow-like layout using HTML + CSS (Flexbox)">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <div class="logo">BMS</div>
+            <h1>BookMyShow — Sample</h1>
+        </div>
+        <div class="search">
+            <input type="search" placeholder="Search movies, events, plays..." />
+            <button>Search</button>
+        </div>
+    </header>
+
+    <nav class="top-nav">
+        <ul>
+            <li class="active">Movies</li>
+            <li>Events</li>
+            <li>Plays</li>
+            <li>Sports</li>
+            <li>Activities</li>
+        </ul>
+    </nav>
+
+    <section class="featured-slider">
+        <button class="slider-btn prev-btn" aria-label="Previous">❮</button>
+        <button class="slider-btn next-btn" aria-label="Next">❯</button>
+        <div class="slider-track" id="sliderTrack">
+            <div class="slide">
+                <video src="intrusted_in_making_a_short_su.mp4" poster="Gemini_Generated_Image_hoxtgrhoxtgrhoxt (1).png"
+                    controls loop autoplay playsinline></video>
+            </div>
+
+            <div class="slide">
+                <img src="Gemini_Generated_Image_yetn47yetn47yetn.png" alt="Featured movie poster">
+            </div>
+            <div class="slide">
+                <img src="Gemini_Generated_Image_ulfiwulfiwulfiwu.png" alt="Featured movie poster">
+            </div>
+            <div class="slide">
+                <img src="Gemini_Generated_Image_b7pzvib7pzvib7pz.png" alt="Featured movie poster">
+            </div>
+
+            <div class="slide">
+                <img src="Gemini_Generated_Image_kexezbkexezbkexe.png" alt="Featured movie poster">
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <aside class="filters">
+            <h2>Filters</h2>
+            <div class="filter-group">
+                <label>Genre</label>
+                <select>
+                    <option>All</option>
+                    <option>Action</option>
+                    <option>Drama</option>
+                    <option>Comedy</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Language</label>
+                <select>
+                    <option>All</option>
+                    <option>English</option>
+                    <option>Hindi</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Sort</label>
+                <select>
+                    <option>Popular</option>
+                    <option>Newest</option>
+                </select>
+            </div>
+        </aside>
+
+        <section class="content">
+            <div class="hero">
+                <h2>Now Showing</h2>
+                <p>Explore movies and book your seats — sample layout built with Flexbox.</p>
+            </div>
+
+            <div class="movies">
+                <!-- Movie card template repeated -->
+                <article class="card">
+                    <div class="poster">
+                        <img src="Gemini_Generated_Image_hoxtgrhoxtgrhoxt (1).png" alt="Karthik Chakka movie poster">
+                    </div>
+                    <div class="info">
+                        <h3>Karthik Chakka</h3>
+                        <p class="meta">Sci-fi • 2h 15m</p>
+                        <div class="actions">
+                            <span class="rating">8.4</span>
+                            <button class="book">Book</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="poster">
+                        <img src="Gemini_Generated_Image_yetn47yetn47yetn.png" alt="The Last Tune poster">
+                    </div>
+                    <div class="info">
+                        <h3>The Last Tune</h3>
+                        <p class="meta">Drama • 1h 50m</p>
+                        <div class="actions">
+                            <span class="rating">7.9</span>
+                            <button class="book">Book</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="poster">
+                        <img src="Gemini_Generated_Image_uphdw4uphdw4uphd.png" alt="Comedy Nights poster">
+                    </div>
+                    <div class="info">
+                        <h3>Comedy Nights</h3>
+                        <p class="meta">Comedy • 1h 40m</p>
+                        <div class="actions">
+                            <span class="rating">7.2</span>
+                            <button class="book">Book</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="poster">
+                        <img src="Gemini_Generated_Image_prx271prx271prx2.png" alt="Racing Hearts poster">
+                    </div>
+                    <div class="info">
+                        <h3>Racing Hearts</h3>
+                        <p class="meta">Action • 2h 05m</p>
+                        <div class="actions">
+                            <span class="rating">8.0</span>
+                            <button class="book">Book</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="poster">
+                        <img src="Gemini_Generated_Image_ghgtmjghgtmjghgt.png" alt="Hidden Truths poster">
+                    </div>
+                    <div class="info">
+                        <h3>Hidden Truths</h3>
+                        <p class="meta">Thriller • 2h 10m</p>
+                        <div class="actions">
+                            <span class="rating">8.6</span>
+                            <button class="book">Book</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="poster">
+                        <img src="Gemini_Generated_Image_b7pzvib7pzvib7pz.png" alt="Animated Adventures poster">
+                    </div>
+                    <div class="info">
+                        <h3>Animated Adventures</h3>
+                        <p class="meta">Family • 1h 30m</p>
+                        <div class="actions">
+                            <span class="rating">7.5</span>
+                            <button class="book">Book</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Sample site — built with HTML & CSS (Flexbox). Not for production.</p>
+    </footer>
+
+    <script>
+        const track = document.getElementById('sliderTrack');
+        document.querySelector('.prev-btn').addEventListener('click', () => {
+            track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' });
+        });
+        document.querySelector('.next-btn').addEventListener('click', () => {
+            track.scrollBy({ left: track.clientWidth, behavior: 'smooth' });
+        });
+
+        // Auto-slide every 15 seconds
+        setInterval(() => {
+            if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 10) {
+                track.scrollTo({ left: 0, behavior: 'smooth' });
+            } else {
+                track.scrollBy({ left: track.clientWidth, behavior: 'smooth' });
+            }
+        }, 15000);
+    </script>
+</body>
+
+</html>
