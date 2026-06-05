@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 180px);
+            gap: 20px;
+            max-width: 1100px;
+            background-color: #0f1024;
+
+        }
+
+        .card {
+            margin-top: 20px;
+            margin-left: 10px;
+            margin-right: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #2d2bd8, #1a1f8a);
+
+            border-radius: 16px;
+
+        }
+
+        .card3 {
+            margin-top: 20px;
+            margin-left: 10px;
+            margin-right: 10px;
+            display: flex;
+            grid-column: 3/5;
+            grid-row: 1/2;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e4e4ef, #1a1f8a);
+            border-radius: 16px;
+        }
+
+        .card4 {
+            margin-top: 20px;
+            margin-left: 10px;
+            margin-right: 10px;
+            display: flex;
+            grid-column: 1/5;
+            grid-row: 2/3;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e4e4ef, #1a1f8a);
+
+            border-radius: 16px;
+        }
+
+        .card6 {
+            margin-top: 20px;
+            margin-left: 10px;
+            margin-right: 10px;
+            display: flex;
+            grid-column: 2/5;
+            grid-row: 3/4;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e4e4ef, #1a1f8a);
+            border-radius: 16px;
+        }
+
+        .container1 {
+            display: grid;
+            height: 400px;
+            width: 100%;
+            padding: 20px;
+            grid-template-columns: 200px 1fr 200px;
+            grid-template-rows: 80px 1fr 60px;
+            grid-template-areas: "header header header"
+                "sidebar main aside"
+                "footer footer footer";
+            gap: 12px;
+
+            background-color: #0f1024;
+
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #1a1f8a;
+            color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: #dbdce0 solid 1px;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #1a1f8a;
+            color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: #dbdce0 solid 1px;
+        }
+
+        .main {
+            grid-area: main;
+            background-color: #1a1f8a;
+            color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: #dbdce0 solid 1px;
+        }
+
+        .aside {
+            grid-area: aside;
+            background-color: #1a1f8a;
+            color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: #dbdce0 solid 1px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #b9bac3;
+            color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: #dbdce0 solid 1px;
+        }
+
+        .container2 {
+            display: grid;
+            grid-template-columns: repeat(4, 50px);
+            grid-template-rows: repeat(4, 50px);
+            gap: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #0f1024;
+        }
+
+        .item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #2d2bd8, #1a1f8a);
+            border-radius: 16px;
+            padding: 18px;
+            color: #fff;
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+        }
+
+        .item1 {
+            display: flex;
+            background-color: #0e0ed6;
+            border-radius: 16px;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            color: #fff;
+
+        }
+
+        .container3 {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            grid-template-rows: 100px 1fr 100px;
+            grid-template-areas:
+                "one two three"
+                "four five six"
+                "seven eight nine";
+            gap: 10px;
+            height: 600px;
+            width: 100%;
+            background-color: #a4a8ef;
+            border: #cecedd solid 1px;
+
+            margin: 10px;
+        }
+
+        .box1 {
+            height: 50px;
+            width: 50px;
+            background-color: black;
+        }
+
+        .one {
+            grid-area: one;
+            background-color: blue;
+            justify-self: end;
+            align-self: end;
+            display: flex;
+            border: #0ed629 solid 1px;
+        }
+
+        .two {
+            grid-area: two;
+            background-color: lightgreen;
+            justify-self: center;
+            align-self: center;
+            display: flex;
+        }
+
+        .three {
+            grid-area: three;
+            background-color: purple;
+            justify-self: start;
+            align-self: end;
+            display: flex
+        }
+
+        .four {
+            grid-area: four;
+            background-color: orange;
+            justify-self: start;
+            align-self: start;
+            display: flex
+        }
+
+        .five {
+            grid-area: five;
+            background-color: skyblue;
+            justify-self: center;
+            align-self: end;
+            display: flex
+        }
+
+        .six {
+            grid-area: six;
+            background-color: lightgreen;
+            justify-self: end;
+            align-self: start;
+            display: flex
+        }
+
+        .seven {
+            grid-area: seven;
+            background-color: purple;
+            align-self: center;
+            justify-self: end;
+            display: flex;
+        }
+
+        .eight {
+            grid-area: eight;
+            background-color: orange;
+            align-self: center;
+            justify-self: start;
+            display: flex;
+        }
+
+        .nine {
+            grid-area: nine;
+            background-color: skyblue;
+            align-self: center;
+            justify-self: start;
+            display: flex;
+        }
+
+
+        h1 {
+            color: antiquewhite;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container4 {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            grid-template-rows: 100px 1fr 100px;
+            grid-template-areas:
+                "one two three"
+                "four five six"
+                "seven eight nine";
+            gap: 10px;
+            height: 600px;
+            width: 100%;
+            background-color: #a4a8ef;
+            border: #cecedd solid 1px;
+
+            margin: 10px;
+        }
+
+        .box1 {
+            height: 50px;
+            width: 50px;
+            background-color: black;
+        }
+
+        .one1 {
+            grid-area: one;
+            background-color: blue;
+            justify-self: start;
+            align-self: start;
+            display: flex;
+            border: #0ed629 solid 1px;
+        }
+
+        .two2 {
+            grid-area: two;
+            background-color: lightgreen;
+            justify-self: center;
+            align-self: end;
+            display: flex;
+        }
+
+        .three3 {
+            grid-area: three;
+            background-color: purple;
+            justify-self: end;
+            align-self: start;
+            display: flex
+        }
+
+        .four4 {
+            grid-area: four;
+            background-color: orange;
+            justify-self: start;
+            align-self: center;
+            display: flex
+        }
+
+        .five5 {
+            grid-area: five;
+            background-color: skyblue;
+            justify-self: center;
+            align-self: center;
+            display: flex
+        }
+
+        .six6 {
+            grid-area: six;
+            background-color: lightgreen;
+            justify-self: end;
+            align-self: center;
+            display: flex
+        }
+
+        .seven7 {
+            grid-area: seven;
+            background-color: purple;
+            align-self: end;
+            justify-self: start;
+            display: flex;
+        }
+
+        .eight8 {
+            grid-area: eight;
+            background-color: orange;
+            align-self: start;
+
+            justify-self: center;
+            display: flex;
+        }
+
+        .nine9 {
+            grid-area: nine;
+            background-color: skyblue;
+            align-self: end;
+            justify-self: end;
+            display: flex;
+        }
+
+
+        h1 {
+            color: antiquewhite;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container5 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
+
+            gap: 20px;
+            height: 600px;
+            width: 1000px;
+            background-color: #02031a;
+            border: #cecedd solid 1px;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .check {
+
+            background: linear-gradient(135deg, #a856de, #46046c);
+            display: flex;
+
+            border-radius: 16px;
+        }
+
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            grid-template-rows: 600px 1fr 100px;
+            grid-template-areas:
+                "dash1 dash2 "
+                "dash4 dash5 dash6"
+                "dash7 dash8 dash9";
+
+            gap: 20px;
+            height: 600px;
+            width: 1000px;
+        }
+
+        .dash1 {
+            background: linear-gradient(135deg, #a856de, #46046c);
+            display: flex;
+            border-radius: 16px;
+        }
+
+        .dash2 {
+            background: linear-gradient(135deg, #a856de, #46046c);
+            display-area: flex;
+            border-radius: 16px;
+
+
+        }
+
+        .dash3 {
+            background: linear-gradient(135deg, #a856de, #46046c);
+            display: flex;
+            border-radius: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">Card 1</div>
+        <div class="card">Card 2</div>
+        <div class="card3">Card 3</div>
+        <div class="card4">Card 4</div>
+        <div class="card">Card 5</div>
+        <div class="card6">Card 6</div>
+
+
+    </div>
+    <hr>
+    <hr>
+    <div class="container1">
+        <div class="header">Head</div>
+        <div class="sidebar">Side</div>
+        <div class="main">Main</div>
+        <div class="aside">Aside</div>
+        <div class="footer">Foot</div>
+
+    </div>
+    <hr>
+    <hr>
+    <div class="container2">
+        <div class="item">1</div>
+        <div class="item1">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+        <div class="item">7</div>
+        <div class="item">8</div>
+        <div class="item">9</div>
+        <div class="item">10</div>
+        <div class="item">11</div>
+        <div class="item">12</div>
+        <div class="item">13</div>
+
+    </div>
+
+
+    <hr>
+    <hr>
+    <hr>
+
+    <div class="container3">
+        <div class="one">
+            <div class="box1" id="a"></div>
+        </div>
+        <div class="two">
+            <div class="box1" id="b"></div>
+        </div>
+        <div class="three">
+            <div class="box1" id="c"></div>
+        </div>
+        <div class="four">
+            <div class="box1" id="d"></div>
+        </div>
+        <div class="five">
+            <div class="box1" id="e"></div>
+        </div>
+        <div class="six">
+            <div class="box1" id="f"></div>
+        </div>
+        <div class="seven">
+            <div class="box1" id="g"></div>
+        </div>
+        <div class="eight">
+            <div class="box1" id="h"></div>
+        </div>
+        <div class="nine">
+            <div class="box1" id="i"></div>
+        </div>
+    </div>
+    <hr>
+    <hr>
+
+
+    <div class="container4">
+        <div class="one1">
+            <div class="box1" id="a"></div>
+        </div>
+        <div class="two2">
+            <div class="box1" id="b"></div>
+        </div>
+        <div class="three3">
+            <div class="box1" id="c"></div>
+        </div>
+        <div class="four4">
+            <div class="box1" id="d"></div>
+        </div>
+        <div class="five5">
+            <div class="box1" id="e"></div>
+        </div>
+        <div class="six6">
+            <div class="box1" id="f"></div>
+        </div>
+        <div class="seven7">
+            <div class="box1" id="g"></div>
+        </div>
+        <div class="eight8">
+            <div class="box1" id="h"></div>
+        </div>
+        <div class="nine9">
+            <div class="box1" id="i"></div>
+        </div>
+    </div>
+    <hr>
+    <hr>
+
+
+    <div class="container5">
+        <div class="check">
+
+        </div>
+
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+        <div class="check"></div>
+
+
+
+
+
+
+    </div>
+    <hr>
+    <hr>
+    <div class="dashboard">
+        <div class="dash1"></div>
+        <div class="dash2"></div>
+        <div class="dash3"></div>
+        <div class="dash4"></div>
+        <div class="dash5"></div>
+        <div class="dash6"></div>
+        <div class="dash7"></div>
+        <div class="dash8"></div>
+        <div class="dash9"></div>
+    </div>
+    <hr>
+    <hr>
+
+
+</body>
+
+</html>
