@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #2c3338;
+            color: #fff;
+            font-family: Segoe UI, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            height: 58px;
+            background: #212529;
+            border-bottom: 1px solid #3d444b;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 25px;
+        }
+
+        .nav-left,
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-link {
+            color: #cfd4da;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .nav-link:hover {
+            color: #fff;
+        }
+
+        /* CONTENT */
+        .container {
+            padding: 22px;
+        }
+
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .page-title {
+            font-size: 40px;
+            font-weight: 300;
+        }
+
+        .breadcrumb {
+            color: #8ab4ff;
+        }
+
+        /* INFO BOXES */
+        .row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .small-box {
+            flex: 1;
+            border-radius: 6px;
+            overflow: hidden;
+            color: #fff;
+        }
+
+        .small-box .top {
+            padding: 18px;
+            height: 110px;
+        }
+
+        .small-box h2 {
+            font-size: 52px;
+            font-weight: 700;
+        }
+
+        .small-box p {
+            margin-top: 5px;
+        }
+
+        .small-box .bottom {
+            text-align: center;
+            padding: 8px;
+            background: rgba(0, 0, 0, .15);
+        }
+
+        .blue {
+            background: #0d6efd;
+        }
+
+        .green {
+            background: #198754;
+        }
+
+        .yellow {
+            background: #ffc107;
+            color: #000;
+        }
+
+        .red {
+            background: #dc3545;
+        }
+
+        /* CONTENT ROW */
+        .content-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1f252b;
+            border: 1px solid #454d55;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .chart-card {
+            flex: 1.5;
+        }
+
+        .map-card {
+            flex: 1;
+        }
+
+        .card-header {
+            padding: 14px 18px;
+            border-bottom: 1px solid #454d55;
+            font-size: 22px;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        /* CHART IMAGE */
+        .fake-chart {
+            height: 300px;
+            background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200');
+            background-size: cover;
+            background-position: center;
+            border-radius: 4px;
+        }
+
+        /* MAP IMAGE */
+        .fake-map {
+            height: 300px;
+            background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1200');
+            background-size: cover;
+            background-position: center;
+            border-radius: 4px;
+        }
+
+        /* CHAT */
+        .chat-card {
+            margin-top: 20px;
+            width: 60%;
+        }
+
+        .chat-body {
+            padding: 15px;
+        }
+
+        .msg {
+            background: #343a40;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .msg-blue {
+            background: #0d6efd;
+        }
+
+        /* FOOTER */
+        .footer {
+            margin-top: 30px;
+            border-top: 1px solid #454d55;
+            padding: 18px 22px;
+            display: flex;
+            justify-content: space-between;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="nav-link">☰</div>
+            <div class="nav-link">Live Preview</div>
+            <div class="nav-link">Documentation</div>
+        </div>
+
+        <div class="nav-right">
+            <div class="nav-link">🔍</div>
+            <div class="nav-link">🔔</div>
+            <div class="nav-link">Login / Register</div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="page-header">
+            <div class="page-title">Dashboard</div>
+            <div class="breadcrumb">Home / Dashboard</div>
+        </div>
+
+        <div class="row">
+            <div class="small-box blue">
+                <div class="top">
+                    <h2>150</h2>
+                    <p>New Orders</p>
+                </div>
+                <div class="bottom">More Info</div>
+            </div>
+
+            <div class="small-box green">
+                <div class="top">
+                    <h2>53%</h2>
+                    <p>Bounce Rate</p>
+                </div>
+                <div class="bottom">More Info</div>
+            </div>
+
+            <div class="small-box yellow">
+                <div class="top">
+                    <h2>44</h2>
+                    <p>User Registrations</p>
+                </div>
+                <div class="bottom">More Info</div>
+            </div>
+
+            <div class="small-box red">
+                <div class="top">
+                    <h2>65</h2>
+                    <p>Unique Visitors</p>
+                </div>
+                <div class="bottom">More Info</div>
+            </div>
+        </div>
+
+        <div class="content-row">
+
+            <div class="card chart-card">
+                <div class="card-header">Sales Value</div>
+                <div class="card-body">
+                    <div class="fake-chart"></div>
+                </div>
+            </div>
+
+            <div class="card map-card">
+                <div class="card-header">Visitors Map</div>
+                <div class="card-body">
+                    <div class="fake-map"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card chat-card">
+            <div class="card-header">Direct Chat</div>
+
+            <div class="chat-body">
+                <div class="msg">
+                    Is this template really for free? That's unbelievable!
+                </div>
+
+                <div class="msg msg-blue">
+                    You better believe it!
+                </div>
+
+                <div class="msg">
+                    Working with AdminLTE on a great new app! Wanna join?
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div>Copyright © 2026 ME</div>
+        <div>Anything you want</div>
+    </footer>
+
+</body>
+
+</html>
